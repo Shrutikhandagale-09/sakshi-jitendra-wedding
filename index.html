@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#40151e">
+<meta name="description" content="A celebration of love, compassion, equality and togetherness.">
+<title>A Celebration of Love | Wedding Invitation</title>
+<style>
+:root{--wine:#40151e;--wine2:#5a202b;--gold:#c6a15b;--gold2:#e0c486;--ivory:#f5eedf;--ink:#2a2020;--teal:#173f3d;--muted:#d8cbb7;--paper:#fffaf1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Georgia,"Times New Roman",serif}a{color:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 24px;color:var(--ivory);background:radial-gradient(ellipse at center,#71313c 0%,var(--wine) 68%);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;inset:20px;border:1px solid rgba(224,196,134,.55);pointer-events:none}.hero:after{inset:29px;border-color:rgba(224,196,134,.22)}.hero-inner{position:relative;z-index:1;max-width:1000px}.mandala{font-size:35px;color:var(--gold2);letter-spacing:12px;margin-bottom:24px}.eyebrow,.section-kicker{font:600 11px/1.7 Arial,sans-serif;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold2)}
+h1{font-size:clamp(42px,7.8vw,88px);font-weight:normal;line-height:1.08;margin:20px 0;color:#f7ebd4}.amp{font-style:italic;color:var(--gold2);font-size:.72em}.hero p{font-size:18px;line-height:1.9;color:#eadcc4;max-width:680px;margin:20px auto}.hero .date{margin-top:30px;font:12px Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2)}.scroll{margin-top:42px;font:10px Arial,sans-serif;letter-spacing:3px;color:var(--muted)}
+.goldline{width:90px;height:1px;background:var(--gold);margin:24px auto}.hero .goldline{width:120px}section{padding:86px 20px}.wrap{max-width:1080px;margin:auto}.section-kicker{text-align:center;color:#98743d}h2{text-align:center;font-size:clamp(32px,5vw,49px);font-weight:normal;color:var(--wine);margin:12px 0 18px}.intro{text-align:center;max-width:760px;margin:0 auto;color:#65544e;line-height:1.9;font-size:17px}
+.couple{background:linear-gradient(135deg,#eee3d0,#f7f0e5)}.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin-top:48px}.person{text-align:center;background:#fdf8ef;padding:18px 18px 28px;border:1px solid #d8c49b;box-shadow:0 14px 38px #40151e12;position:relative}.person:before{content:"";position:absolute;inset:7px;border:1px solid #e8d9bd;pointer-events:none}.photo{height:430px;background:linear-gradient(145deg,#e3d5bf,#cdb99a);display:grid;place-items:center;overflow:hidden;position:relative;border:1px solid #d5bd8e}.photo img{width:100%;height:100%;object-fit:contain;display:block;background:#e5d8c4}.photo .placeholder{padding:20px;text-align:center;color:#604c43;font:12px/2 Arial,sans-serif;letter-spacing:2px}.person h3{font-size:29px;font-weight:normal;color:var(--wine);margin:22px 0 5px}.person .role{font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#9a7946}.person .ornament{color:#b18a4d;letter-spacing:7px;margin-top:12px}
+.quote-band{background:var(--teal);color:var(--ivory);text-align:center;padding:66px 20px}.quote-band .symbol{font-size:34px;color:var(--gold2)}.quote-band blockquote{font-size:clamp(23px,3vw,34px);font-style:italic;line-height:1.5;max-width:850px;margin:18px auto}.quote-band p{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--gold2)}
+.events{background:#f7f1e6}.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:45px}.event{border:1px solid #c9ad75;background:var(--paper);padding:34px 30px 30px;text-align:center;position:relative;box-shadow:0 12px 32px #40151e0b;overflow:hidden}.event:before{content:"";position:absolute;inset:8px;border:1px solid #e4d5b8;pointer-events:none}.event:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #eadbbd;border-radius:50%;top:-105px;right:-70px;box-shadow:0 0 0 12px #eadbbd22,0 0 0 25px #eadbbd11;pointer-events:none}.event.haldi{background:linear-gradient(155deg,#fff9e9,#fff5dc)}.event.wedding{background:linear-gradient(155deg,#fffaf2,#f8eee5)}.event .flower{font-size:29px;color:#a27d42}.event h3{font-size:32px;font-weight:normal;color:var(--wine);margin:12px 0}.event .when{font:600 10px Arial,sans-serif;letter-spacing:2px;color:#98743d;text-transform:uppercase}.event .event-date{font-size:20px;color:var(--wine);margin:18px 0 8px}.event .event-time{font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#98743d}.event .venue{margin:22px auto 16px;padding:14px 12px;border-top:1px solid #e6d5b3;border-bottom:1px solid #e6d5b3;max-width:340px}.event .venue-label{font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#98743d}.event .venue p{margin:8px 0 0;line-height:1.7;color:#62544d}.event .detail{font-size:14px;line-height:1.7;color:#79685e;margin-top:15px}.event-number{font:10px Arial,sans-serif;letter-spacing:2px;color:#ad8c54;margin-top:20px}
+.values{background:#e9dfcf}.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}.value{padding:28px 20px;border-top:2px solid var(--gold);background:#f7f0e4;text-align:center}.value h3{font-size:22px;font-weight:normal;color:var(--wine);margin:7px 0}.value p{font:14px/1.7 Arial,sans-serif;color:#665b53;margin:0}
+.ambedkar{background:var(--wine);color:var(--ivory)}.ambedkar h2{color:#f4e6ca}.legacy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;max-width:900px;margin:42px auto 0}.legacy-card{background:#321018;border:1px solid var(--gold);padding:18px;text-align:center;position:relative;box-shadow:0 16px 40px #0003}.legacy-card:before{content:"";position:absolute;inset:7px;border:1px solid #e0c4866b;pointer-events:none}.legacy-ornament{color:var(--gold2);font-size:20px;letter-spacing:8px;margin:2px 0 14px}.legacy-photo{height:360px;background:#e9dec9;border:3px double var(--gold2);padding:8px;display:flex;align-items:center;justify-content:center;overflow:hidden}.legacy-photo img{width:100%;height:100%;object-fit:contain;display:block}.legacy-placeholder{width:100%;height:100%;display:grid;place-content:center;text-align:center;color:#8c6d38;font:600 13px/2 Arial,sans-serif;letter-spacing:2px;border:1px dashed #b89b68}.legacy-placeholder small{font-size:10px;letter-spacing:1px}.legacy-card h3{font-size:27px;font-weight:normal;color:#f4e6ca;margin:22px 0 10px}.legacy-copy{font-size:16px;line-height:1.8;color:#eadcc7;margin:0 6px 14px}
+.closing{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#e8dcc7,#f5eddf)}.closing h2{font-size:clamp(36px,6vw,60px)}.closing p{max-width:650px;margin:20px auto;line-height:1.9;color:#65544e}.family-line{font-size:17px;color:var(--wine);margin-top:30px}.footer{background:#261016;color:#cdbb9d;text-align:center;padding:28px 20px;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+@media(max-width:700px){section{padding:65px 18px}.people,.event-grid,.values-grid,.legacy-grid{grid-template-columns:1fr}.people{gap:22px}.photo{height:390px}.legacy-grid{max-width:440px}.legacy-photo{height:340px}.event{padding:30px 22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* --- Celebration edition: layered ornament, richer cards and refined spacing --- */
+:root{--saffron:#d59a35;--rose:#7a3541;--deep:#260d14;--leaf:#64714b}
+body{background:#f4eddf}
+.topbar{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;justify-content:center;padding:22px 18px;color:#ead9b7;font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.topbar span{padding:10px 20px;border:1px solid #e0c48666;border-radius:30px;background:#2b101744;backdrop-filter:blur(8px)}
+.hero{min-height:100svh;padding-top:115px;padding-bottom:85px;background:radial-gradient(ellipse at 50% 38%,#85414b 0%,#5a202b 43%,#2b0d15 100%)}
+.hero:before{inset:18px;border:1px solid #e0c48699;border-radius:3px}
+.hero:after{inset:27px;border:1px solid #e0c48638;border-radius:3px}
+.hero-inner:before,.hero-inner:after{content:'✧';position:absolute;color:#e0c48688;font-size:clamp(80px,15vw,180px);font-weight:normal;top:40%;transform:translateY(-50%);pointer-events:none}
+.hero-inner:before{left:-.2em}.hero-inner:after{right:-.2em}
+.hero-inner{width:min(100%,1050px)}
+.mandala{font-size:42px;letter-spacing:16px;text-shadow:0 0 24px #e0c48655}
+.hero .eyebrow{display:inline-block;border-top:1px solid #e0c48677;border-bottom:1px solid #e0c48677;padding:10px 18px}
+h1{font-family:Georgia,serif;font-size:clamp(39px,7.2vw,84px);letter-spacing:-1.5px;text-shadow:0 5px 24px #1b080c66}
+.hero p{font-size:clamp(16px,2vw,19px)}
+.hero .date{display:inline-block;border:1px solid #e0c48699;border-radius:40px;padding:14px 22px;background:#2a0e1744;letter-spacing:2px}
+.scroll{margin-top:38px}
+section{position:relative}
+.couple{background:radial-gradient(ellipse at 50% 0%,#f9f2e6,#e9ddc9)}
+.couple:before,.events:before,.values:before{content:'✦   ❋   ✦';display:block;text-align:center;color:#b08b50;letter-spacing:12px;font-size:19px;margin:-28px auto 35px}
+.people{gap:42px;max-width:900px;margin:55px auto 0}
+.person{padding:15px 15px 30px;background:linear-gradient(145deg,#fffdf7,#f3e7d4);border:1px solid #c8aa70;box-shadow:0 20px 50px #40151e1a;transition:transform .25s ease,box-shadow .25s ease}
+.person:hover{transform:translateY(-5px);box-shadow:0 25px 55px #40151e25}
+.person:before{inset:7px;border:1px solid #d9c49a}
+.photo{height:clamp(310px,42vw,475px);border:5px solid #f8f0e1;outline:1px solid #c6a15b;outline-offset:-1px;background:linear-gradient(145deg,#e9dcc8,#cbb58e);}
+.photo img{object-fit:contain;background:linear-gradient(145deg,#e9dcc8,#cbb58e)}
+.person h3{font-size:clamp(23px,3vw,30px);margin:24px 8px 8px}
+.person .role{display:inline-block;padding:8px 17px;border:1px solid #d8c49b;border-radius:30px;background:#f8f0e1;letter-spacing:2.5px}
+.person .ornament{margin-top:16px}
+.quote-band{background:radial-gradient(ellipse at center,#20534f,#123331);position:relative;overflow:hidden}
+.quote-band:before,.quote-band:after{content:'☸';position:absolute;color:#e0c48612;font-size:210px;top:50%;transform:translateY(-50%)}
+.quote-band:before{left:-50px}.quote-band:after{right:-50px}
+.quote-band blockquote{position:relative;z-index:1;font-family:Georgia,serif}
+.events{background:linear-gradient(180deg,#f9f4e9,#eee2ce)}
+.event-grid{gap:32px;max-width:950px;margin:55px auto 0}
+.event{padding:42px 30px 34px;border:1px solid #c5a15f;box-shadow:0 18px 45px #40151e12;border-radius:4px;min-height:390px}
+.event:before{inset:9px;border:1px solid #e2d1ae}
+.event.haldi{background:linear-gradient(150deg,#fff9e8 0%,#f8e9bd 100%)}
+.event.wedding{background:linear-gradient(150deg,#fffaf4 0%,#f0dfd5 100%)}
+.event .flower{display:grid;place-items:center;width:58px;height:58px;border:1px solid #c6a15b;border-radius:50%;margin:0 auto 17px;background:#fff9e9;font-size:27px}
+.event.wedding .flower{background:#f8eee6;color:#6b2b37}
+.event h3{font-size:clamp(29px,4vw,36px)}
+.event .event-date{font-size:23px;font-weight:normal;letter-spacing:.5px;margin:21px 0 9px}
+.event .event-time{display:inline-block;padding:9px 16px;border-radius:30px;background:#6d4d2420;color:#77552a;font-weight:bold}
+.event .venue{margin:25px auto 18px;padding:17px 12px;border-top:1px solid #c6a15b80;border-bottom:1px solid #c6a15b80}
+.event .venue p{font-size:15px;font-weight:bold;color:#4b3831}
+.event-number{margin-top:24px}
+.values{background:linear-gradient(135deg,#e8ddca,#f4eddf)}
+.values-grid{max-width:950px;margin:48px auto 0;gap:22px}
+.value{border:1px solid #d8c49b;border-top:3px solid #b08b50;box-shadow:0 12px 28px #40151e0a;padding:31px 22px;background:#fbf6ed}
+.value .flower{font-size:25px;color:#a27d42}
+.ambedkar{background:radial-gradient(ellipse at top,#642b36,#35111a 70%)}
+.ambedkar:before{content:'☸';display:block;text-align:center;color:#e0c48677;font-size:27px;margin:-28px auto 28px}
+.legacy-grid{gap:35px;max-width:940px}
+.legacy-card{padding:20px 20px 24px;background:linear-gradient(150deg,#431923,#260d14);border:1px solid #d1ad68}
+.legacy-photo{height:clamp(290px,34vw,390px);background:#e8ddca;border:4px double #d9b86f;padding:10px}
+.legacy-photo img{object-fit:contain}
+.legacy-card h3{font-size:clamp(23px,3vw,29px)}
+.closing{background:radial-gradient(ellipse at top,#f8f0e2,#e5d5bb)}
+.closing h2{max-width:780px;margin:14px auto}
+.family-line{display:inline-block;padding:18px 35px;border:1px solid #c6a15b;background:#fff8ebaa;min-width:250px}
+.footer{padding:32px 20px;letter-spacing:2.5px}
+@media(max-width:700px){.topbar{padding-top:15px}.topbar span{font-size:9px;letter-spacing:2px}.hero{padding-top:100px}.hero-inner:before,.hero-inner:after{font-size:75px;top:30%}.people{max-width:440px}.photo{height:390px}.event{min-height:0;padding:36px 23px}.quote-band:before,.quote-band:after{font-size:120px}.legacy-photo{height:330px}}
+@media(hover:none){.person:hover{transform:none}}
+
+
+/* Interactive welcome / invitation cover */
+body.invitation-locked{overflow:hidden}
+.welcome-screen{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:28px 18px;background:radial-gradient(ellipse at 50% 35%,#793541 0%,#4a1923 48%,#210a11 100%);color:#f7ebd4;overflow:auto;transition:opacity .9s ease,visibility .9s ease}
+.welcome-screen:before,.welcome-screen:after{content:"";position:absolute;inset:14px;border:1px solid #e0c48699;pointer-events:none}
+.welcome-screen:after{inset:23px;border-color:#e0c48645}
+.welcome-screen.is-opening{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-card{position:relative;z-index:1;width:min(100%,560px);text-align:center;padding:clamp(30px,6vw,58px) clamp(22px,5vw,52px);border:1px solid #d9b86f;background:linear-gradient(145deg,#57212cdd,#2b0e17f2);box-shadow:0 28px 90px #10040888}
+.welcome-card:before{content:"";position:absolute;inset:8px;border:1px solid #e0c48655;pointer-events:none}
+.welcome-seal{width:82px;height:82px;border:1px solid #e0c486;border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;color:#e8cb8c;font-size:37px;box-shadow:0 0 0 7px #e0c48612,0 0 30px #e0c48620}
+.welcome-kicker{font:600 10px/1.8 Arial,sans-serif;letter-spacing:3.4px;text-transform:uppercase;color:#e0c486}
+.welcome-card h2{color:#fff0d6;font-size:clamp(34px,7vw,53px);line-height:1.12;margin:20px 0 13px}
+.welcome-amp{font-style:italic;color:#e0c486;font-size:.7em}
+.welcome-copy{font-size:15px;line-height:1.9;color:#e9d9c2;max-width:390px;margin:18px auto 23px}
+.welcome-date{display:inline-block;padding:11px 18px;border-top:1px solid #c6a15b88;border-bottom:1px solid #c6a15b88;color:#e8cb8c;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.open-invitation{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:30px;padding:15px 25px;border:1px solid #e8cb8c;background:linear-gradient(135deg,#e4c47f,#b88b45);color:#32121a;font:600 10px Arial,sans-serif;letter-spacing:2.2px;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 24px #10040855;transition:transform .2s ease,box-shadow .2s ease}
+.open-invitation:hover{transform:translateY(-3px);box-shadow:0 13px 30px #10040877}
+.open-invitation:focus-visible{outline:3px solid #fff0d6;outline-offset:5px}
+.welcome-hint{font:9px Arial,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:#cdbb9d;margin-top:19px}
+@media(max-width:480px){.welcome-card{padding:34px 22px}.welcome-seal{width:70px;height:70px}.welcome-copy{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.welcome-screen,.open-invitation{transition:none}}
+
+</style>
+</head>
+<body class="invitation-locked">
+<div class="welcome-screen" id="welcomeScreen" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+ <div class="welcome-card">
+  <div class="welcome-seal" aria-hidden="true">☸</div>
+  <div class="welcome-kicker">A special invitation · 2027</div>
+  <h2 id="welcomeTitle">You Are<br>Warmly Invited</h2>
+  <div class="welcome-kicker">to celebrate the wedding of</div>
+  <h2 style="font-size:clamp(25px,5vw,37px);margin:16px 0 8px">Sakshi <span class="welcome-amp">&amp;</span> Jitendra</h2>
+  <p class="welcome-copy">With the blessings of the Buddha, our elders and our families, we welcome you to share in a beautiful beginning filled with love, compassion and togetherness.</p>
+  <div class="welcome-date">17 January 2027 · Wedding Celebration</div><br>
+  <button class="open-invitation" id="openInvitation" type="button">Open Invitation <span aria-hidden="true">✧</span></button>
+  <div class="welcome-hint">A little click opens a day full of love</div>
+ </div>
+</div>
+
+<header class="hero"><div class="topbar"><span>✦ &nbsp; The Wedding Celebration &nbsp; ✦</span></div><div class="hero-inner">
+ <div class="mandala" aria-hidden="true">☸ ✦ ☸</div><div class="eyebrow">With the blessings of the Buddha &amp; our elders</div>
+ <h1>Sakshi Rahul Khandagale<br><span class="amp">&amp;</span><br>Jitendra Ravindra Shardul</h1>
+ <p>Two hearts, one journey — beginning a new chapter rooted in love, compassion, equality and togetherness.</p><div class="goldline"></div>
+ <div class="date">A beautiful beginning, blessed with love · 17 January 2027</div><div class="scroll">PLEASE JOIN US IN CELEBRATION ↓</div>
+</div></header>
+<section class="couple"><div class="wrap">
+ <div class="section-kicker">The people of the day</div><h2>Two Souls, One Beautiful Journey</h2>
+ <p class="intro">With grateful hearts and the love of our families, we invite you to bless the union of two souls as they begin their journey together.</p>
+ <div class="people">
+  <article class="person"><div class="photo"><img src="D:\buddhist_wedding_invitation 3\images\Bride.jpg.jpeg" alt="Bride portrait" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;placeholder&quot;>BRIDE PHOTO<br><br>Add your portrait<br>images/bride.jpg</div>'"></div><h3>Sakshi Rahul Khandagale</h3><div class="role">The Bride</div><div class="ornament">✦ ❋ ✦</div></article>
+  <article class="person"><div class="photo"><img src="D:\buddhist_wedding_invitation 3\images\Groom.jpg.jpeg" alt="Groom portrait" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;placeholder&quot;>GROOM PHOTO<br><br>Add your portrait<br>images/groom.jpg</div>'"></div><h3>Jitendra Ravindra Shardul</h3><div class="role">The Groom</div><div class="ornament">✦ ❋ ✦</div></article>
+ </div>
+</div></section>
+<section class="quote-band"><div class="symbol">☸</div><blockquote>“Hatred does not cease by hatred, but only by love; this is the eternal rule.”</blockquote><p>Dhammapada · Verse 5</p></section>
+<section class="events"><div class="wrap">
+ <div class="section-kicker">Save the celebrations</div><h2>Wedding Festivities</h2><p class="intro">Two special occasions, one joyful celebration. Your presence and blessings will make these moments unforgettable.</p>
+ <div class="event-grid">
+  <article class="event haldi"><div class="flower">✿</div><div class="when">A day of colour, sunshine &amp; laughter</div><h3>Haldi Ceremony</h3><div class="event-date">15 January 2027</div><div class="event-time">5:00 PM onwards</div><div class="venue"><div class="venue-label">The celebration takes place at</div><p>[Nisarg Marriage Lawn, near vishranti dhaba, kondeshwar road, juveli gaon, Badlapur east]</p></div><div class="detail">Come dressed in the warmth of yellow and celebrate with blessings, smiles and a little haldi!</div><div class="event-number">✦ &nbsp; CEREMONY ONE &nbsp; ✦</div></article>
+  <article class="event wedding"><div class="flower">☸</div><div class="when">A promise, a partnership, a new beginning</div><h3>Wedding Ceremony</h3><div class="event-date">17 January 2027</div><div class="event-time">5:55 PM onwards</div><div class="venue"><div class="venue-label">Join us at</div><p>[Maharaja banquet hall, near macdonalds, new panvel highway, Badlapur east]</p></div><div class="detail">Witness the beginning of a lifetime built on love, equality, compassion and partnership.</div><div class="event-number">✦ &nbsp; CEREMONY TWO &nbsp; ✦</div></article>
+ </div>
+</div></section>
+<section class="values"><div class="wrap"><div class="section-kicker">A union guided by wisdom</div><h2>Our Wedding, Our Values</h2><p class="intro">Inspired by the teachings of the Buddha, may this partnership grow through kindness, understanding and respect.</p>
+ <div class="values-grid"><div class="value"><div class="flower">☸</div><h3>Compassion</h3><p>Meet one another with gentleness, empathy and a caring heart.</p></div><div class="value"><div class="flower">❋</div><h3>Equality</h3><p>Walk side by side, honouring each other's dignity and dreams.</p></div><div class="value"><div class="flower">✦</div><h3>Wisdom</h3><p>Build a life with patience, mindful words and thoughtful actions.</p></div></div>
+</div></section>
+<section class="ambedkar"><div class="wrap"><div class="section-kicker" style="color:#dfc17e">A tribute to the guiding lights</div><h2>Wisdom, Dignity &amp; Equality</h2><div class="legacy-grid">
+ <article class="legacy-card"><div class="legacy-ornament">✦ ❋ ✦</div><div class="legacy-photo"><img src="D:\buddhist_wedding_invitation 3\images\ambedkar.jpg.webp" alt="Dr. B. R. Ambedkar" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;legacy-placeholder&quot;>ADD PHOTO HERE<br><small>Save as images/ambedkar.jpg</small></div>'"></div><h3>Dr. B. R. Ambedkar</h3><p class="legacy-copy">Inspired by his vision of liberty, equality and fraternity, may this marriage always be a partnership of equals — grounded in mutual respect, education and shared progress.</p></article>
+ <article class="legacy-card"><div class="legacy-ornament">☸ ❋ ☸</div><div class="legacy-photo"><img src="D:\buddhist_wedding_invitation 3\images\Buddha.jpg.png" alt="Gautam Buddha" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;legacy-placeholder&quot;>ADD PHOTO HERE<br><small>Save as images/buddha.jpg</small></div>'"></div><h3>Gautam Buddha</h3><p class="legacy-copy">May the Buddha's teachings illuminate the path ahead with loving-kindness, compassion, mindfulness and peace.</p></article>
+</div></div></section>
+<section class="closing"><div class="mandala" style="color:#98743d">☸</div><div class="section-kicker">With love &amp; gratitude</div><h2>Your Presence Is Our Blessing</h2><p>We look forward to celebrating this beautiful beginning with you. Join us as our families come together to witness a bond built on love, friendship and shared values.</p><div class="goldline"></div><p class="family-line"><strong>[The Khandagale &amp; Shardul Family]</strong><br><br>[8657314352/8767447759]</p></section>
+<footer class="footer">With the blessings of the Buddha · A new journey begins</footer>
+
+<script>
+(function(){
+  const screen = document.getElementById('welcomeScreen');
+  const openButton = document.getElementById('openInvitation');
+  if (!screen || !openButton) return;
+  function openInvite(){
+    screen.classList.add('is-opening');
+    document.body.classList.remove('invitation-locked');
+    window.setTimeout(function(){ screen.remove(); }, 950);
+  }
+  openButton.addEventListener('click', openInvite);
+})();
+</script>
+
+</body></html>
